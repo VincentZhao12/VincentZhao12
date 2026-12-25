@@ -1,14 +1,7 @@
-# Hi I'm Vincent Zhao 🚀
+![R2-D2 and C-3PO crossing the desert near Jabba’s Palace under twin suns](./desert.gif)
 
-I'm a Computer Science Student at Purdue University and Software Developer at the [Office of the Indiana State Chemist](https://oisc.purdue.edu/). Some things that I am interested in and have been pursuing are
+**hey, i’m vincent.** i work on [robinhood wallet](https://robinhood.com/wallet/).
 
-- Robotics 🤖
-- Full Stack Development 🖥️
-- Computer Vision 👀
-- Data Science 📊
+robotics · mobile development · movies · cooking
 
-## For more information about my projects and experience visit [my portfolio website](https://vincentzhao.fr)
-
-## Here are my GitHub Stats
-
-[![Vincent's GitHub stats](https://github-readme-stats.vercel.app/api/top-langs/?username=VincentZhao12&layout=compact&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
+[vincentzhao.fr](https://vincentzhao.fr) · [linkedin](https://www.linkedin.com/in/vincent-zhao-aa3357267/)
